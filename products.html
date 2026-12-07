@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Listing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">Your Name</div>
+    <ul class="nav-links">
+      <li><a href="index.html">About</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero small-hero">
+    <h1>Product Listing</h1>
+    <p>Filter and sort products</p>
+  </header>
+
+  <main>
+    <section>
+      <div class="filters">
+        <div class="filter-item">
+          <label for="categoryFilter">Category</label>
+          <select id="categoryFilter">
+            <option value="all">All</option>
+            <option value="Electronics">Electronics</option>
+            <option value="Fashion">Fashion</option>
+            <option value="Home">Home</option>
+            <option value="Books">Books</option>
+          </select>
+        </div>
+
+        <div class="filter-item">
+          <label for="priceFilter">Max Price: <strong id="priceLabel">&#8377;4000</strong></label>
+          <input type="range" id="priceFilter" min="100" max="4000" step="100" value="4000">
+        </div>
+
+        <div class="filter-item">
+          <label for="sortSelect">Sort By</label>
+          <select id="sortSelect">
+            <option value="rating-desc">Rating: High to Low</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="name-asc">Name: A to Z</option>
+          </select>
+        </div>
+      </div>
+
+      <p id="resultCount" class="result-count"></p>
+      <div id="productGrid" class="grid three"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Your Name | ApexPlanet Internship Task 4</p>
+  </footer>
+
+  <script src="products.js"></script>
+</body>
+</html>
